@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TextChanger-React/static/css/main.a79a5d66.css",
+    "main.js": "/TextChanger-React/static/js/main.68305f44.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/TextChanger-React/static/js/453.fd2f0c4a.chunk.js",
+    "index.html": "/TextChanger-React/index.html",
+    "main.a79a5d66.css.map": "/TextChanger-React/static/css/main.a79a5d66.css.map",
+    "main.68305f44.js.map": "/TextChanger-React/static/js/main.68305f44.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/TextChanger-React/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a79a5d66.css",
+    "static/js/main.68305f44.js"
+  ]
+}
